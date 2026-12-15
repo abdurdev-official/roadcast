@@ -1,0 +1,21 @@
+{
+  "name": "roadcast",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "python3 -m unittest discover",
+    "build": "vite build && mkdir -p netlify/functions && cp plan.cjs netlify/functions/plan.cjs && cp _redirects dist/",
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.92.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tar": "^8.1.8",
+    "vite": "^6.4.6"
+  }
+}

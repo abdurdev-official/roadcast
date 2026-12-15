@@ -1,0 +1,10 @@
+.venv/
+node_modules/
+__pycache__/
+dist/
+.netlify/
+runtime/
+*.zip
+.env*
+.DS_Store
+netlify/functions/
